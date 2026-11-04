@@ -6,10 +6,10 @@
     8,
     1
   ],
-  "released": "2026-11-04T19:04:12Z",
+  "released": "2026-11-04T19:08:28Z",
   "download_url": "https://github.com/privateloris/blender-project-timer/releases/download/v1.8.1/project_timer-1.8.1.zip",
   "changelog": "",
   "blender_min": "4.0.0",
-  "size_bytes": 25096,
-  "sha256": "2d3030aebe4303e3c2fe036d522cd8df0181db3262734d3028fa633db9bc76a0"
+  "size_bytes": 25081,
+  "sha256": "918169d361837c5d03e05aad976d41ff12715408dfda810ade624487c9c30273"
 }
