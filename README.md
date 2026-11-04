@@ -9,9 +9,10 @@ Tracks work sessions in Blender, with pause detection via a sidecar file, and ex
 
 ## Features
 
-- Session timer shown in the Info header
-- Pause detection based on activity
-- CSV export of the recorded sessions
+- Sidebar panel (View3D > Sidebar > Timer) showing the tracked time; toggle button in the Info header
+- Manual add/subtract of time, reset
+- Detected pauses can be accepted as pause or kept as work time
+- CSV export and clearing of the session history
 
 
 ## Stored data
