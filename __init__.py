@@ -1,5 +1,5 @@
 # Project Timer -- Blender add-on
-# Copyright (C) 2026 Loris van Gils
+# Copyright (C) 2026 privateloris
 # SPDX-License-Identifier: GPL-3.0-or-later
 # This program is free software: see LICENSE for the full text.
 
@@ -17,7 +17,7 @@ from bpy_extras.io_utils import ExportHelper
 
 bl_info = {
     "name": "Project Timer",
-    "author": "Loris van Gils",
+    "author": "privateloris",
     "version": (1, 8, 1),
     "blender": (4, 0, 0),
     "location": "Info",
@@ -679,7 +679,7 @@ class ProjectTimerPreferences(bpy.types.AddonPreferences):
         default=True,
         description=(
             "Write a .timer.json file next to the .blend file. "
-            "Enables reliable pause detection across crashes and restarts. "
+            "Enables pause detection across crashes and restarts. "
             "Disable to keep the directory clean (loses crash recovery)"
         )
     )

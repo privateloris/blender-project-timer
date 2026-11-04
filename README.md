@@ -18,7 +18,7 @@ Tracks work sessions in Blender, with pause detection via a sidecar file, and ex
 ## Stored data
 
 The timer writes a `.timer.json` file next to your `.blend` file. CSV export is a local file you
-choose yourself. Nothing is sent anywhere.
+choose yourself. Nothing is sent anywhere except the optional update check described below.
 
 
 ## Updates

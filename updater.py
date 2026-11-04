@@ -1,5 +1,5 @@
 # Project Timer -- Blender add-on
-# Copyright (C) 2026 Loris van Gils
+# Copyright (C) 2026 privateloris
 # SPDX-License-Identifier: GPL-3.0-or-later
 # This program is free software: see LICENSE for the full text.
 
