@@ -1,15 +1,12 @@
 {
   "id": "timer",
-  "version": "1.8.1",
+  "version": "1.9.0",
   "version_tuple": [
     1,
-    8,
-    1
+    9,
+    0
   ],
-  "released": "2026-11-04T19:08:28Z",
-  "download_url": "https://github.com/privateloris/blender-project-timer/releases/download/v1.8.1/project_timer-1.8.1.zip",
-  "changelog": "",
-  "blender_min": "4.0.0",
-  "size_bytes": 25081,
-  "sha256": "918169d361837c5d03e05aad976d41ff12715408dfda810ade624487c9c30273"
+  "released": "2026-12-17T00:00:00Z",
+  "blender_min": "4.2.0",
+  "changelog": "Project Timer has moved (needs Blender 4.2+).\n1. Disable and remove this add-on.\n2. Preferences > Get Extensions > Repositories >\n   + > Add Remote Repository, paste this URL:\nhttps://software.madmandept.com/update/blender/index.json\n3. Search for Project Timer there and install it.\nThe Install button here does nothing."
 }
